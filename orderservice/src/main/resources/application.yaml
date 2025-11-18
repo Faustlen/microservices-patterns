@@ -1,0 +1,18 @@
+server:
+  port: 8081
+spring:
+  application:
+    name: order-service
+
+resilience4j:
+  retry:
+    instances:
+      paymentService:
+        maxAttempts: 3
+        waitDuration: 500ms
+  circuitbreaker:
+    instances:
+      paymentService:
+        slidingWindowSize: 3
+        failureRateThreshold: 50
+        waitDurationInOpenState: 10s

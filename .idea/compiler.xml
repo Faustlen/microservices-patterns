@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <bytecodeTargetLevel>
+      <module name="apigateway" target="17" />
+      <module name="apigateway.main" target="17" />
+      <module name="apigateway.test" target="17" />
+      <module name="orderservice" target="17" />
+      <module name="orderservice.main" target="17" />
+      <module name="orderservice.test" target="17" />
+      <module name="paymentservice" target="17" />
+      <module name="paymentservice.main" target="17" />
+      <module name="paymentservice.test" target="17" />
+      <module name="shippingservice" target="17" />
+      <module name="shippingservice.main" target="17" />
+      <module name="shippingservice.test" target="17" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="apigateway" options="-parameters" />
+      <module name="apigateway.main" options="-parameters" />
+      <module name="apigateway.test" options="-parameters" />
+      <module name="orderservice" options="-parameters" />
+      <module name="orderservice.main" options="-parameters" />
+      <module name="orderservice.test" options="-parameters" />
+      <module name="paymentservice" options="-parameters" />
+      <module name="paymentservice.main" options="-parameters" />
+      <module name="paymentservice.test" options="-parameters" />
+      <module name="shippingservice" options="-parameters" />
+      <module name="shippingservice.main" options="-parameters" />
+      <module name="shippingservice.test" options="-parameters" />
+    </option>
+  </component>
+</project>
